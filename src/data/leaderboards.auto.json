@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-14",
+  "refreshedAt": "2026-12-16",
   "sources": {
     "ltcb": "http://mattmahoney.net/dc/text.html",
     "silesia": "http://mattmahoney.net/dc/silesia.html",
@@ -68,6 +68,20 @@
     ],
     "silesia": [
       {
+        "method": "<a href=https://github.com/catcherintheroad-hub/silesia-hybrid/tree/v3.0.0>silesia-hybrid v3</a>",
+        "metric": "25,578,391 B",
+        "metricShort": "25578391",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      },
+      {
+        "method": "<a href=https://github.com/hxim/paq8px>paq8px_v218</a> -12L",
+        "metric": "27,541,219 B",
+        "metricShort": "27541219",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      },
+      {
         "method": "paq8px_v217 -12L",
         "metric": "27,682,006 B",
         "metricShort": "27682006",
@@ -92,20 +106,6 @@
         "method": "paq8px_v209 -12L",
         "metric": "28,025,541 B",
         "metricShort": "28025541",
-        "lowerIsBetter": true,
-        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
-      },
-      {
-        "method": "paq8px_v206 -12TL",
-        "metric": "28,241,197 B",
-        "metricShort": "28241197",
-        "lowerIsBetter": true,
-        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
-      },
-      {
-        "method": "precomp v0.4.7 -cn | cmix v21",
-        "metric": "28,261,094 B",
-        "metricShort": "28261094",
         "lowerIsBetter": true,
         "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
       }
@@ -334,9 +334,9 @@
     ]
   },
   "boardUpdatedAt": {
-    "enwik9_mahoney": "2026-12-14",
-    "silesia": "2026-12-14",
-    "hutter": "2026-12-14",
+    "enwik9_mahoney": "2026-12-16",
+    "silesia": "2026-12-16",
+    "hutter": "2026-12-16",
     "clic_image_0_15": "2026-08-29",
     "clic_image_0_075": "2026-08-29"
   },
