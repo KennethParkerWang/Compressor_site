@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-22",
+  "refreshedAt": "2026-12-23",
   "sources": {
     "ltcb": "http://mattmahoney.net/dc/text.html",
     "silesia": "http://mattmahoney.net/dc/silesia.html",
@@ -336,7 +336,7 @@
   "boardUpdatedAt": {
     "enwik9_mahoney": "2026-12-20",
     "silesia": "2026-12-20",
-    "hutter": "2026-12-22",
+    "hutter": "2026-12-23",
     "clic_image_0_15": "2026-08-29",
     "clic_image_0_075": "2026-08-29"
   },
