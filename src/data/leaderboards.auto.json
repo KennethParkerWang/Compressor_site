@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-24",
+  "refreshedAt": "2026-12-25",
   "sources": {
     "ltcb": "http://mattmahoney.net/dc/text.html",
     "silesia": "http://mattmahoney.net/dc/silesia.html",
@@ -68,9 +68,23 @@
     ],
     "silesia": [
       {
+        "method": "<a href=https://github.com/kznsq/flz>flz</a> 2.0 -smax",
+        "metric": "25,539,293 B",
+        "metricShort": "25539293",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      },
+      {
         "method": "<a href=https://github.com/catcherintheroad-hub/silesia-hybrid/tree/v3.0.0>silesia-hybrid v3</a>",
         "metric": "25,578,391 B",
         "metricShort": "25578391",
+        "lowerIsBetter": true,
+        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
+      },
+      {
+        "method": "flz 2.0 -x -m4",
+        "metric": "26,672,672 B",
+        "metricShort": "26672672",
         "lowerIsBetter": true,
         "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
       },
@@ -92,20 +106,6 @@
         "method": "paq8px_v215 -12L",
         "metric": "27,825,511 B",
         "metricShort": "27825511",
-        "lowerIsBetter": true,
-        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
-      },
-      {
-        "method": "paq8px_v210 -12L",
-        "metric": "27,987,907 B",
-        "metricShort": "27987907",
-        "lowerIsBetter": true,
-        "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
-      },
-      {
-        "method": "paq8px_v209 -12L",
-        "metric": "28,025,541 B",
-        "metricShort": "28025541",
         "lowerIsBetter": true,
         "sourceUrl": "http://mattmahoney.net/dc/silesia.html"
       }
@@ -334,9 +334,9 @@
     ]
   },
   "boardUpdatedAt": {
-    "enwik9_mahoney": "2026-12-24",
-    "silesia": "2026-12-24",
-    "hutter": "2026-12-24",
+    "enwik9_mahoney": "2026-12-25",
+    "silesia": "2026-12-25",
+    "hutter": "2026-12-25",
     "clic_image_0_15": "2026-08-29",
     "clic_image_0_075": "2026-08-29"
   },
